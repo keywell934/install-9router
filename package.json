@@ -1,0 +1,12 @@
+{
+  "name": "9router",
+  "version": "0.5.30",
+  "description": "9Router CLI - Start and manage 9Router server",
+  "bin": {
+    "9router": "cli.js"
+  },
+  "main": "cli.js",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
